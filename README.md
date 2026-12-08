@@ -1,16 +1,13 @@
-## Hi there 👋
+# Chinar Sakrikar
 
-<!--
-**chinar98/chinar98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Engineer & Team Lead | Azure Databricks, Snowflake, AWS | PySpark, Python, SQL**
 
-Here are some ideas to get you started:
+I build cloud data pipelines and lead engineering delivery from design through production release.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **Azure Databricks lakehouse modernization** — Modernized pipelines with PySpark, Delta Lake, and Unity Catalog. Coordinated release validation and mentored engineers.
+- **SQL Server to Snowflake migration** — Designed migration pipelines, automated ingestion with Snowpipe and Azure Data Factory, and built a self-service Streamlit app.
+- **AWS data engineering** — Built data pipelines with Amazon S3, AWS Glue, Kinesis, and Lambda.
+
+[LinkedIn](https://www.linkedin.com/in/chinar-sakrikar-143703178)
